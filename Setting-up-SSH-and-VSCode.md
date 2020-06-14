@@ -70,7 +70,7 @@ git commit -m "the message string that summarizes your changes"
 
 That's how to use the commands for git. However, VSCode has made the user interface so that several actions can be taken from within the window itself.
 
-![8f30918a.png](:storage\9fd49508-b356-4662-860f-bdcc0317fa91\8f30918a.png)
+![commiting](images/commiting.png)
 
 By clicking the Source Control tab, you can see a list of files that have changed. By clicking the `+` next to a file that has changed, I've moved it to the "Staged" list.
 
@@ -80,14 +80,14 @@ If I were to click the Checkmark, then a new changeset would be created, that wo
 
 When I want to push my branch, and all it's changesets up to the Github Repo, I can click the ellipsis next to the checkmark, and click "Push to...". This'll trigger a popup in the top-middle of your window. And from that popup, you can select `origin`.
 
-![74a20414.png](:storage\9fd49508-b356-4662-860f-bdcc0317fa91\74a20414.png)
+![push-to-origin](images/push-to-origin.png)
 
 You don't need to push the changesets all the time. I usually will make several commits before pushing to origin.
 
 ---
 
-#### Example of how branches can stem from another, and how they're merged back in.
-![605f1a91.png](:storage\9fd49508-b356-4662-860f-bdcc0317fa91\605f1a91.png)
+#### Example of how branches can stem from another, and how they're merged back in.  
+![tree-branches](images/tree-branches.png)
 
 ---
 #### VSCode Plugins
@@ -100,6 +100,6 @@ Here are some plugins I suggest to install from the VSCode marketplace, all free
 
 If you ever need to get into the VSCode or any Plugin settings, press F1, and in the popup, type "settings". Then click "Open User Settings".
 
-![cf5d2724.png](:storage\9fd49508-b356-4662-860f-bdcc0317fa91\cf5d2724.png)
+![open-user-settings](images/open-user-settings.png)
 
 From within the settings, you can search for a specific setting you're wanting to alter.
