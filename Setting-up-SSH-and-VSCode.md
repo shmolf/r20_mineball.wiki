@@ -29,6 +29,8 @@ git config --global user.name "[name]"
 
 git config --global user.email "[email address]"
 - Example: git config --global user.email "shmolf@gmail.com"
+
+git config --global core.autocrlf false
 ```
 
 ---
