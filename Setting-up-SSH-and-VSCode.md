@@ -46,7 +46,7 @@ _It's not important to collapse it. Just a suggestion if you need more screen-re
 In the terminal, you can run your various git commands.
 ```
 git status
-- This'll tell you what branch your own (initially master), and any files that may have changed.
+- This'll tell you what branch your on (initially master), and any files that may have changed.
 
 git branch
 - This'll list all the branches you have, and which one you're currently working with.
