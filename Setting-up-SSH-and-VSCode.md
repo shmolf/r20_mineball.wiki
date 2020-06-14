@@ -22,6 +22,16 @@ Open the Public SSH key you've created. You'll know it's the public file, becaus
 Copy all the text within that file, and paste it into the Github's textbox, where it explains what the beginins of the string of text will look like.
 
 ---
+#### Setting up some global Git configurations
+```bash
+git config --global user.name "[name]"
+- Example: git config --global user.name "Nicholas Browning"
+
+git config --global user.email "[email address]"
+- Example: git config --global user.email "shmolf@gmail.comc"
+```
+
+---
 #### Cloning the Repo to you local box
 
 Continue using `Git Bash`, and **C**hange **D**irectory to where you want the program repo to be copied. For me, I have a folder under my Home directory called `Prog_Projects`, where all my repos are cloned. The `~` means: "From my home directory..."
@@ -43,7 +53,7 @@ After opening VSCode, go to File->"Open Folder", and select the Repo folder you'
 VSCode has a terminal towards the bottom of the window. This can be collapsed/expanded by pressing `CTRL+BackTick`. The first time, you'll probably need to press that combination twice.  
 _It's not important to collapse it. Just a suggestion if you need more screen-realestate for coding._
 
-In the terminal, you can run your various git commands.
+In the terminal, you can run your various git commands. [Github's Cheat Sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet/)
 ```
 git status
 - This'll tell you what branch your on (initially master), and any files that may have changed.
