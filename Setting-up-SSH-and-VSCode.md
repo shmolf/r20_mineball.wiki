@@ -25,10 +25,10 @@ Copy all the text within that file, and paste it into the Github's textbox, wher
 #### Setting up some global Git configurations
 ```bash
 git config --global user.name "[name]"
-- Example: git config --global user.name "Nicholas Browning"
+# Example: git config --global user.name "Nicholas Browning"
 
 git config --global user.email "[email address]"
-- Example: git config --global user.email "shmolf@gmail.com"
+# Example: git config --global user.email "shmolf@gmail.com"
 
 # To help perpetuate linux-style line endings
 git config --global core.autocrlf false
