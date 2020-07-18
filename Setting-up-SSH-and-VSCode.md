@@ -30,7 +30,11 @@ git config --global user.name "[name]"
 git config --global user.email "[email address]"
 - Example: git config --global user.email "shmolf@gmail.com"
 
+# To help perpetuate linux-style line endings
 git config --global core.autocrlf false
+
+# To reference the current branch when pushing to the repo
+git config --global push.default current
 ```
 
 ---
